@@ -141,7 +141,7 @@
     "standings": [
       {
         "rank": 1,
-        "team": "JYSA North Legends FC - Rosado Qualified for CAYSA Fall Championships 11/14-15",
+        "team": "JYSA North Legends FC - Rosado Qualified for Western District Championships Dec 5-6",
         "gp": 5,
         "w": 5,
         "l": 0,
@@ -272,32 +272,108 @@
   "championship": {
     "u11": {
       "standings": [
-        { "rank": 1, "team": "Surge 15/16B Elite Maroon",           "gp": 3, "w": 3, "l": 0, "t": 0, "gf": 6, "ga": 1, "pts": 26, "isNorthLegends": false },
-        { "rank": 2, "team": "BatCity U11",                         "gp": 3, "w": 1, "l": 1, "t": 1, "gf": 5, "ga": 4, "pts": 14, "isNorthLegends": false },
-        { "rank": 3, "team": "JYSA North Legends FC - Castellanos", "gp": 3, "w": 1, "l": 1, "t": 1, "gf": 2, "ga": 2, "pts": 12, "isNorthLegends": true  },
-        { "rank": 4, "team": "Elgin United (Ramirez)",              "gp": 3, "w": 0, "l": 3, "t": 0, "gf": 3, "ga": 9, "pts": 3,  "isNorthLegends": false }
+        {
+          "rank": 1,
+          "team": "Surge 15/16B Elite Maroon",
+          "gp": 3,
+          "w": 3,
+          "l": 0,
+          "t": 0,
+          "gf": 6,
+          "ga": 1,
+          "pts": 26,
+          "isNorthLegends": false
+        },
+        {
+          "rank": 2,
+          "team": "BatCity U11",
+          "gp": 3,
+          "w": 1,
+          "l": 1,
+          "t": 1,
+          "gf": 5,
+          "ga": 4,
+          "pts": 14,
+          "isNorthLegends": false
+        },
+        {
+          "rank": 3,
+          "team": "JYSA North Legends FC - Castellanos",
+          "gp": 3,
+          "w": 1,
+          "l": 1,
+          "t": 1,
+          "gf": 2,
+          "ga": 2,
+          "pts": 12,
+          "isNorthLegends": true
+        },
+        {
+          "rank": 4,
+          "team": "Elgin United (Ramirez)",
+          "gp": 3,
+          "w": 0,
+          "l": 3,
+          "t": 0,
+          "gf": 3,
+          "ga": 9,
+          "pts": 3,
+          "isNorthLegends": false
+        }
       ]
     },
     "u12": {
       "standings": [
-        { "rank": 1, "team": "JYSA North Legends FC - Rosado", "gp": 3, "w": 2, "l": 0, "t": 1, "gf": 6, "ga": 3, "pts": 21, "isNorthLegends": true  },
-        { "rank": 2, "team": "La Manada U12/11",               "gp": 3, "w": 2, "l": 1, "t": 0, "gf": 5, "ga": 4, "pts": 18, "isNorthLegends": false },
-        { "rank": 3, "team": "FC Westlake Hooligans",          "gp": 3, "w": 1, "l": 1, "t": 1, "gf": 2, "ga": 2, "pts": 12, "isNorthLegends": false },
-        { "rank": 4, "team": "Nueva Generacion U12B",          "gp": 3, "w": 0, "l": 3, "t": 0, "gf": 3, "ga": 7, "pts": 3,  "isNorthLegends": false }
+        {
+          "rank": 1,
+          "team": "JYSA North Legends FC - Rosado",
+          "gp": 3,
+          "w": 2,
+          "l": 0,
+          "t": 1,
+          "gf": 6,
+          "ga": 3,
+          "pts": 21,
+          "isNorthLegends": true
+        },
+        {
+          "rank": 2,
+          "team": "La Manada U12/11",
+          "gp": 3,
+          "w": 2,
+          "l": 1,
+          "t": 0,
+          "gf": 5,
+          "ga": 4,
+          "pts": 18,
+          "isNorthLegends": false
+        },
+        {
+          "rank": 3,
+          "team": "FC Westlake Hooligans",
+          "gp": 3,
+          "w": 1,
+          "l": 1,
+          "t": 1,
+          "gf": 2,
+          "ga": 2,
+          "pts": 12,
+          "isNorthLegends": false
+        },
+        {
+          "rank": 4,
+          "team": "Nueva Generacion U12B",
+          "gp": 3,
+          "w": 0,
+          "l": 3,
+          "t": 0,
+          "gf": 3,
+          "ga": 7,
+          "pts": 3,
+          "isNorthLegends": false
+        }
       ]
     }
   },
-  "stx": {
-    "poolA": [
-      { "rank": 1, "team": "Gregory Portland FC",    "gp": 0, "w": 0, "l": 0, "t": 0, "gf": 0, "ga": 0, "pts": 0, "isNorthLegends": false },
-      { "rank": 2, "team": "North Legends Rosado",   "gp": 0, "w": 0, "l": 0, "t": 0, "gf": 0, "ga": 0, "pts": 0, "isNorthLegends": true  },
-      { "rank": 3, "team": "AAYSA Team 1",           "gp": 0, "w": 0, "l": 0, "t": 0, "gf": 0, "ga": 0, "pts": 0, "isNorthLegends": false }
-    ],
-    "poolB": [
-      { "rank": 1, "team": "Urban Champions Academy", "gp": 0, "w": 0, "l": 0, "t": 0, "gf": 0, "ga": 0, "pts": 0, "isNorthLegends": false },
-      { "rank": 2, "team": "AAYSA Team 2",            "gp": 0, "w": 0, "l": 0, "t": 0, "gf": 0, "ga": 0, "pts": 0, "isNorthLegends": false },
-      { "rank": 3, "team": "CAYSA Team 1",            "gp": 0, "w": 0, "l": 0, "t": 0, "gf": 0, "ga": 0, "pts": 0, "isNorthLegends": false }
-    ]
-  },
-  "updatedAt": "2026-11-21T18:00:00.000Z"
+  "updatedAt": "2026-11-29T08:09:20.956Z"
 }
